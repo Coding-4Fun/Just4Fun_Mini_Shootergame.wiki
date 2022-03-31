@@ -1,5 +1,15 @@
 # Changelog
 
+## Alpha.5
+- Add: GameState für Win/Loose Conditions
+- Add: GameOver
+- Add: Parallax Effekt für den Hintergrund
+- Add: Cooldown für den Schuss mit anzeige als Balken
+- Add: Umschalten Game Pausieren (Esc)
+- Add: Indikator der Position des Bullets ausserhalb des Bildschirms
+- Überarbeitung der UI
+- Bugfixes
+
 ## Alpha.4
 - UI: Kleine Erweiterung im UI
 - UI: Ein kleines Hauptmneü mit einem Play Button
