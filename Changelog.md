@@ -1,5 +1,29 @@
 # Changelog
 
+## Alpha.6
+- Einstellungen für maximale Spielzeit
+  - Einstellungen in UI
+  - Anzeige der Rundenzeit im Game HUD
+- Godot 4 Migration
+- Visuelle Überarbeitung des Pause Screens
+  - Wirkliches pausieren des Game Process
+- Überarbeitung der UI Menüs
+- Settingspanel hat jetzt einen Hintergrund für bessere Lesbarkeit
+- Umstellung der Repositorie Struktur
+  - Godot 3.5x
+  - Godot 4.0x aktueller Default Branch
+  - Godot 4.1x
+- Aktualisieren der GitHub Action auf die aktuellsten Versionen
+
+### Bugfixes
+- Fix Option zum de/aktivieren des Targettimer
+- Die meisten Fehler sind bei der Migration entstanden und wurden nicht automatisch Konvertiert
+- Fix der UI Elemente die sehr stark verschoben waren, nach der Konvertierung
+- Fixes GitHub Action für den Windows und Web Export 
+  - sowie zur Bereitstellung als spielbare Version für den Browser
+    - Infos Unter: [issue #14](https://github.com/Coding-4Fun/Just4Fun_Mini_Shootergame/issues/14)
+  - Fix Browsermeldung über falsche Serverheader
+
 ## Alpha.5
 - Add: GameState für Win/Loose Conditions
 - Add: GameOver
